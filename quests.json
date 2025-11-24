@@ -1,0 +1,288 @@
+{
+  "quests": [
+    {
+      "id": 1,
+      "level": 1,
+      "keyword": "たいです",
+      "prompt_en": "Beginner: Write one sentence about something you want to do this week using ～たいです.",
+      "prompt_jp": "【N5】〜たいです を使って、今週したいことを一つ文で書いてください。",
+      "example": "土曜日に友だちとゲームをしたいです。"
+    },
+    {
+      "id": 2,
+      "level": 1,
+      "keyword": "ました",
+      "prompt_en": "Beginner: Write one sentence about something you did yesterday using ～ました.",
+      "prompt_jp": "【N5】〜ました を使って、きのうしたことを一つ文で書いてください。",
+      "example": "きのう、スーパーでりんごを買いました。"
+    },
+    {
+      "id": 3,
+      "level": 1,
+      "keyword": "ませんでした",
+      "prompt_en": "Beginner: Write one sentence about something you didn’t do yesterday using ～ませんでした.",
+      "prompt_jp": "【N5】〜ませんでした を使って、きのうしなかったことを一つ文で書いてください。",
+      "example": "きのう、アニメを見ませんでした。"
+    },
+    {
+      "id": 4,
+      "level": 1,
+      "keyword": "これ",
+      "prompt_en": "Beginner: Make one sentence using これ (this).",
+      "prompt_jp": "【N5】これ を使って一つ文を書いてください。",
+      "example": "これは私のほんです。"
+    },
+    {
+      "id": 5,
+      "level": 1,
+      "keyword": "それ",
+      "prompt_en": "Beginner: Make one sentence using それ (that near listener).",
+      "prompt_jp": "【N5】それ を使って一つ文を書いてください。",
+      "example": "それはおいしいケーキですね。"
+    },
+    {
+      "id": 6,
+      "level": 1,
+      "keyword": "あれ",
+      "prompt_en": "Beginner: Make one sentence using あれ (that over there).",
+      "prompt_jp": "【N5】あれ を使って一つ文を書いてください。",
+      "example": "あれは先生のくるまです。"
+    },
+    {
+      "id": 7,
+      "level": 1,
+      "keyword": "のが好きです",
+      "prompt_en": "Beginner: Write one sentence about something you like doing using ～のが好きです.",
+      "prompt_jp": "【N5】～のが好きです を使って、好きなことを一つ文で書いてください。",
+      "example": "日本語を勉強するのが好きです。"
+    },
+    {
+      "id": 8,
+      "level": 1,
+      "keyword": "から",
+      "prompt_en": "Beginner: Write one sentence using ～から to explain a simple reason.",
+      "prompt_jp": "【N5】〜から を使って、かんたんな りゆう を一つ文で書いてください。",
+      "example": "あついですから、水をのみます。"
+    },
+    {
+      "id": 9,
+      "level": 1,
+      "keyword": "でも",
+      "prompt_en": "Beginner: Write one sentence using でも (but).",
+      "prompt_jp": "【N5】でも を使って一つ文を書いてください。",
+      "example": "日本語はむずかしいです。でも、おもしろいです。"
+    },
+    {
+      "id": 10,
+      "level": 1,
+      "keyword": "に行きます",
+      "prompt_en": "Beginner: Write one sentence about where you’re going this weekend using ～に行きます.",
+      "prompt_jp": "【N5】〜に行きます を使って、こんしゅうまつどこへ行くか一つ文で書いてください。",
+      "example": "日曜日に友だちの家に行きます。"
+    },
+
+    {
+  "id": 11,
+  "level": 1,
+  "keyword": "これは",
+  "prompt_en": "Beginner: Make one sentence starting with これは (this is...).",
+  "prompt_jp": "【N5】「これは〜です」で始まる文を一つ書いてください。",
+  "example": "これは私のペンです。"
+},
+{
+  "id": 12,
+  "level": 1,
+  "keyword": "〜が好きです",
+  "prompt_en": "Beginner: Write one sentence about something you like using ～が好きです.",
+  "prompt_jp": "【N5】〜が好きです を使って、好きなものを一つ書いてください。",
+  "example": "日本の音楽が好きです。"
+},
+{
+  "id": 13,
+  "level": 1,
+  "keyword": "〜ませんか",
+  "prompt_en": "Beginner: Invite someone to do something using ～ませんか.",
+  "prompt_jp": "【N5】〜ませんか を使って、だれかをさそってください。",
+  "example": "いっしょに映画を見ませんか。"
+},
+{
+  "id": 14,
+  "level": 1,
+  "keyword": "どこ",
+  "prompt_en": "Beginner: Ask a simple location question using どこ.",
+  "prompt_jp": "【N5】どこ を使って、かんたんな場所の質問を書いてください。",
+  "example": "トイレはどこですか。"
+},
+{
+  "id": 15,
+  "level": 1,
+  "keyword": "〜ですか",
+  "prompt_en": "Beginner: Ask any very simple question ending in ～ですか.",
+  "prompt_jp": "【N5】〜ですか を使って、やさしい質問を書いてください。",
+  "example": "あなたは学生ですか。"
+},
+
+
+    {
+      "id": 101,
+      "level": 2,
+      "keyword": "そして",
+      "prompt_en": "Intermediate: Write 2–3 sentences about your day using そして at least once.",
+      "prompt_jp": "【N5–N4】きょうの一日について 2〜3文書いてください。文の中で そして を一回以上使ってください。",
+      "example": "きょうは７時におきました。そして、コーヒーをのみました。あとで、日本語をべんきょうしました。"
+    },
+    {
+      "id": 102,
+      "level": 2,
+      "keyword": "ながら",
+      "prompt_en": "Intermediate: Write 2–3 sentences using ～ながら to describe what you do while studying.",
+      "prompt_jp": "【N4】〜ながら を使って、日本語をべんきょうするとき 何をするか 2〜3文で書いてください。",
+      "example": "いつも音楽を聞きながら、日本語をべんきょうします。コーヒーをのみながら、単語をおぼえます。"
+    },
+    {
+      "id": 103,
+      "level": 2,
+      "keyword": "たことがあります",
+      "prompt_en": "Intermediate: Write 2 sentences using ～たことがあります to talk about your experiences.",
+      "prompt_jp": "【N4】〜たことがあります を使って、けいけんについて 2文書いてください。",
+      "example": "日本に行ったことがありますか。私はまだ行ったことがありませんが、いつか行きたいです。"
+    },
+    {
+      "id": 104,
+      "level": 2,
+      "keyword": "と思います",
+      "prompt_en": "Intermediate: Write 2–3 sentences giving your opinion using ～と思います.",
+      "prompt_jp": "【N4】〜と思います を使って、あなたのいけんを 2〜3文書いてください。",
+      "example": "日本語の勉強はたいへんだと思います。でも、毎日つづければ上手になると思います。"
+    },
+    {
+      "id": 105,
+      "level": 2,
+      "keyword": "そうです",
+      "prompt_en": "Intermediate: Write 2 sentences using ～そうです (looks/seems).",
+      "prompt_jp": "【N4】〜そうです（ようす）を使って 2文書いてください。",
+      "example": "このラーメンはおいしそうです。外はさむそうですから、コートをきます。"
+    },
+{
+  "id": 111,
+  "level": 2,
+  "keyword": "〜たり〜たりする",
+  "prompt_en": "Intermediate: Write 2–3 sentences using ～たり～たりする to list activities you did recently.",
+  "prompt_jp": "【N4】〜たり〜たりする を使って、さいきんしたことを 2〜3文で書いてください。",
+  "example": "週末は映画を見たり、買い物をしたりしました。ゆっくり休めました。"
+},
+{
+  "id": 112,
+  "level": 2,
+  "keyword": "〜予定です",
+  "prompt_en": "Intermediate: Write 2 sentences using 〜予定です to describe upcoming plans.",
+  "prompt_jp": "【N4】〜予定です を使って、これからの予定について 2文で書いてください。",
+  "example": "来月、友だちと旅行に行く予定です。楽しみです。"
+},
+{
+  "id": 113,
+  "level": 2,
+  "keyword": "〜すぎて",
+  "prompt_en": "Intermediate: Write 2 sentences using ～すぎて to explain negative results caused by 'too much.'",
+  "prompt_jp": "【N4】〜すぎて を使って、『〜しすぎて〜になった』という文を 2つ書いてください。",
+  "example": "ゲームをしすぎて寝るのが遅くなりました。コーヒーを飲みすぎてお腹が痛いです。"
+},
+{
+  "id": 114,
+  "level": 2,
+  "keyword": "〜ながらも",
+  "prompt_en": "Intermediate: Write 2 sentences using ながらも to show contrast while doing something.",
+  "prompt_jp": "【N4】〜ながらも を使って、対照的なことを 2文で書いてください。",
+  "example": "忙しいながらも、日本語の勉強を続けています。大変ですが楽しいです。"
+},
+{
+  "id": 115,
+  "level": 2,
+  "keyword": "〜ことになっています",
+  "prompt_en": "Intermediate: Write 2 sentences using 〜ことになっています to describe official schedules or rules.",
+  "prompt_jp": "【N4】〜ことになっています を使って、きまりや予定について 2文書いてください。",
+  "example": "学校では8時までに教室に入ることになっています。テストは金曜日に行われることになっています。"
+},
+    {
+  "id": 301,
+  "level": 3,
+  "keyword": "わけではない",
+  "prompt_en": "Hard: Write 2–3 sentences using わけではない to clarify something you don't fully deny.",
+  "prompt_jp": "【N3】わけではない を使って、完全に否定しないことを 2〜3文で書いてください。",
+  "example": "日本語が嫌いなわけではないですが、文法はむずかしいと思います。時間がないだけです。"
+},
+{
+  "id": 302,
+  "level": 3,
+  "keyword": "ように感じる",
+  "prompt_en": "Hard: Write 2–3 sentences using ように感じる to describe a subtle feeling or impression.",
+  "prompt_jp": "【N3】〜ように感じる を使って、あなたの感じた印象について 2〜3文書いてください。",
+  "example": "この曲を聞くと、日本にいたように感じます。なつかしい気持ちになります。"
+},
+{
+  "id": 303,
+  "level": 3,
+  "keyword": "おかげで",
+  "prompt_en": "Hard: Write 2 sentences using おかげで to express a positive result caused by something.",
+  "prompt_jp": "【N3】おかげで を使って、ポジティブな結果を 2文で書いてください。",
+  "example": "みんなが手伝ってくれたおかげで、宿題を早く終わらせることができました。"
+},
+{
+  "id": 304,
+  "level": 3,
+  "keyword": "くせに",
+  "prompt_en": "Hard: Write 2–3 sentences using くせに to show frustration or contradiction.",
+  "prompt_jp": "【N3】くせに を使って、矛盾や不満を表す文を 2〜3書いてください。",
+  "example": "彼は日本語ができないくせに、難しい単語ばかり使おうとします。ちょっと変ですよね。"
+},
+{
+  "id": 305,
+  "level": 3,
+  "keyword": "〜ことにする",
+  "prompt_en": "Hard: Write 2 sentences using ことにする to describe a decision you made.",
+  "prompt_jp": "【N3】〜ことにする を使って、あなたが決めたことを 2文で書いてください。",
+  "example": "毎朝10分日本語を読むことにしました。少しずつ上達したいです。"
+},
+{
+  "id": 306,
+  "level": 3,
+  "keyword": "〜ことは…が",
+  "prompt_en": "Hard: Write 2 sentences using ことは〜が to express a mixed opinion.",
+  "prompt_jp": "【N3】〜ことは〜が を使って、少し曖昧な意見を 2文で書いてください。",
+  "example": "日本語を話すことは話せますが、まだ自信がありません。もっと練習したいです。"
+},
+{
+  "id": 307,
+  "level": 3,
+  "keyword": "〜ようとする",
+  "prompt_en": "Hard: Write 2–3 sentences using ようとする to describe something you try (but maybe fail) to do.",
+  "prompt_jp": "【N3】〜ようとする を使って、挑戦したことについて 2〜3文書いてください。",
+  "example": "日本語で話そうとしたのに、言葉が出てきませんでした。でも、また挑戦しようと思います。"
+},
+{
+  "id": 308,
+  "level": 3,
+  "keyword": "〜最中に",
+  "prompt_en": "Hard: Write 2 sentences using 最中に to describe something that happened in the middle of something else.",
+  "prompt_jp": "【N3】〜最中に を使って、出来事を 2文で書いてください。",
+  "example": "日本語を勉強している最中に、友だちから電話がきました。集中が切れました。"
+},
+{
+  "id": 309,
+  "level": 3,
+  "keyword": "〜に違いない",
+  "prompt_en": "Hard: Write 2 sentences using に違いない to express strong certainty.",
+  "prompt_jp": "【N3】〜に違いない を使って、強い推測を 2文で書いてください。",
+  "example": "彼は今日も遅れるに違いない。まだ家にいると思います。"
+},
+{
+  "id": 310,
+  "level": 3,
+  "keyword": "〜わけがない",
+  "prompt_en": "Hard: Write 2 sentences using わけがない to strongly deny something.",
+  "prompt_jp": "【N3】〜わけがない を使って、強い否定を 2文で書いてください。",
+      "example": "そんなに難しい文法を一日で覚えられるわけがない。時間がもっと必要です。"
+}
+
+  ]
+}
