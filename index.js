@@ -191,6 +191,7 @@ function buildSingleQuestEmbed(quest, difficultyLabel) {
 }
 
 // check if a message in a channel clears that channel's active quest
+// (green checkmark reaction removed)
 function checkQuestCompletion(message) {
     const active = activeQuestsByChannel.get(message.channelId);
     if (!active || !active.quest) return;
@@ -199,7 +200,9 @@ function checkQuestCompletion(message) {
     if (!content) return;
 
     if (content.includes(active.quest.keyword)) {
-        message.react('✅').catch(() => null);
+        // Previously: message.react('✅').catch(() => null);
+        // Completion detection is still possible later if you want to hook into this.
+        return;
     }
 }
 
